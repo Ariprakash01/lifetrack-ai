@@ -1,0 +1,17 @@
+{
+  "name": "LifeTrack AI",
+  "short_name": "LifeTrack",
+  "description": "Mobile-first personal health, daily routine, and productivity tracker.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
